@@ -1,1 +1,1 @@
-Welcome to the cancun wiki!
+Hello Cancun Project Wiki!
