@@ -1,9 +1,14 @@
-Hello Cancun Project Wiki!
+Hello  Project Wiki!
+
 
 
 ```
+$ python3 -m venv .venv
 $ source .venv/bin/activate
+$ python3 -m pip install --upgrade pip
 ```
+
+# 
 
 
 #2 timers
