@@ -1,6 +1,11 @@
 Hello Cancun Project Wiki!
 
 
+```
+$ source .venv/bin/activate
+```
+
+
 #2 timers
 #por unica ocasion, 3 segundos
 #morse, termina, si no hay nada cuento 3 segundos
